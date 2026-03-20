@@ -75,28 +75,3 @@ Technologies Used
 HTML5: Semantic markup structure
 CSS3: Modern styling and responsive design
 Responsive Web Design: Mobile first approach
-
-Notes
-
-All image paths are relative for easy deployment
-External resources (Google Maps, CDN images) are used where appropriate
-Each page includes a footer with copyright information
-
-Recent Updates
-
-Added complete HTML5 boilerplate to all pages
-Created unified CSS stylesheet for consistent styling
-Added back to home navigation to all public pages
-Fixed broken image paths
-Added responsive design support
-Improved typography and spacing
-
-Author
-
-Paras Rana
-
-License
-
-This is a personal portfolio project. Feel free to use it as a template for your own portfolio.
-
-Last Updated: March 2026
