@@ -33,22 +33,24 @@ The portfolio includes a home page with project showcases, individual project de
 
 The HTML Portfolio project follows a clean, organized directory structure that is easy to navigate and maintain. All files are organized logically with clear separation between content, assets, and documentation.
 
+```
 HTML-PortFolio/
-|-- index.html
-|-- README.md
-|-- solution.html
-|-- assets/
-|   |-- style.css
-|   |-- images/
-|       |-- movie-ranking.png
-|       |-- birthday-invite.png
-|       |-- Movie ranking 2026-01-06 002414.png
-|       |-- birthday-invite 2026-01-06 002538.png
-|-- public/
-    |-- about.html
-    |-- contact.html
-    |-- movie-ranking.html
-    |-- birthday-invite.html
+├── index.html
+├── README.md
+├── solution.html
+├── assets/
+│   ├── style.css
+│   └── images/
+│       ├── movie-ranking.png
+│       ├── birthday-invite.png
+│       ├── Movie ranking 2026-01-06 002414.png
+│       └── birthday-invite 2026-01-06 002538.png
+└── public/
+    ├── about.html
+    ├── contact.html
+    ├── movie-ranking.html
+    └── birthday-invite.html
+```
 
 ### Root Level Files
 
