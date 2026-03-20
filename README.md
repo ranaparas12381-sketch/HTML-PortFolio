@@ -50,69 +50,69 @@ HTML-PortFolio/
     |-- movie-ranking.html
     |-- birthday-invite.html
 
-Root Level Files:
+### Root Level Files
 
-index.html - The main landing page and entry point to the portfolio. This page displays the portfolio title, professional introduction, featured project thumbnails with preview images, and navigation links to other sections. This is the first page visitors see when they access the portfolio.
+**index.html** - The main landing page and entry point to the portfolio. This page displays the portfolio title, professional introduction, featured project thumbnails with preview images, and navigation links to other sections. This is the first page visitors see when they access the portfolio.
 
-README.md - This comprehensive documentation file containing complete information about the portfolio, setup instructions, feature descriptions, and usage guidelines. The README provides essential information for anyone wanting to understand or customize the project.
+**README.md** - This comprehensive documentation file containing complete information about the portfolio, setup instructions, feature descriptions, and usage guidelines. The README provides essential information for anyone wanting to understand or customize the project.
 
-solution.html - A reference solution file that serves as an example template demonstrating best practices for HTML structure. This file can be used as a learning reference or starting point for similar projects.
+**solution.html** - A reference solution file that serves as an example template demonstrating best practices for HTML structure. This file can be used as a learning reference or starting point for similar projects.
 
-Assets Directory:
+### Assets Directory
 
 The assets folder contains all external resources required by the portfolio, including stylesheets and images. This organizational structure keeps the project clean and makes it easy to maintain and update resources.
 
-style.css - The main stylesheet for the entire portfolio that controls all visual styling, layout, colors, typography, spacing, and responsive design behavior. This unified stylesheet ensures consistent styling across all pages. It contains rules for different screen sizes, hover effects, animations, and professional design elements. The stylesheet is approximately 150 lines of well-organized, commented CSS code that is easy to modify and extend.
+**style.css** - The main stylesheet for the entire portfolio that controls all visual styling, layout, colors, typography, spacing, and responsive design behavior. This unified stylesheet ensures consistent styling across all pages. It contains rules for different screen sizes, hover effects, animations, and professional design elements. The stylesheet is approximately 150 lines of well-organized, commented CSS code that is easy to modify and extend.
 
-images/ - A subdirectory containing all image assets used throughout the portfolio. This includes project preview screenshots and promotional images. Images are stored with descriptive names for easy identification and updates.
+**images/** - A subdirectory containing all image assets used throughout the portfolio. This includes project preview screenshots and promotional images. Images are stored with descriptive names for easy identification and updates.
 
-Public Directory:
+### Public Directory
 
 The public folder contains individual project pages and supplementary pages that provide detailed content beyond the main portfolio landing page. Each page is designed to be accessible from the main site through navigation links.
 
-about.html - The About Me page providing detailed personal or professional information about the portfolio owner. This page includes a biographical section with professional description, background information, and personal achievements. Visitors can learn more about Paras Rana's background, experience, and qualifications through well-written content and professional presentation.
+**about.html** - The About Me page providing detailed personal or professional information about the portfolio owner. This page includes a biographical section with professional description, background information, and personal achievements. Visitors can learn more about Paras Rana's background, experience, and qualifications through well-written content and professional presentation.
 
-contact.html - The Contact Information page displaying various ways to get in touch. This page includes phone number, email address, and physical mailing address. The page is formatted clearly for easy reference and accessibility. Contact details are presented in an organized manner with appropriate labeling.
+**contact.html** - The Contact Information page displaying various ways to get in touch. This page includes phone number, email address, and physical mailing address. The page is formatted clearly for easy reference and accessibility. Contact details are presented in an organized manner with appropriate labeling.
 
-movie-ranking.html - A detailed project page showcasing a movie ranking project. This page displays the top favorite movies with individual descriptions and ratings. Each movie entry includes the title, genre, and personal commentary about why it was selected. This page demonstrates the ability to create clean, organized lists and descriptive content.
+**movie-ranking.html** - A detailed project page showcasing a movie ranking project. This page displays the top favorite movies with individual descriptions and ratings. Each movie entry includes the title, genre, and personal commentary about why it was selected. This page demonstrates the ability to create clean, organized lists and descriptive content.
 
-birthday-invite.html - A creative project page displaying a birthday invitation. This page features party details, event date and time, information about what to bring, and location details with a Google Maps link. The page includes an image of a birthday cake and presents the invitation in an engaging, festive manner.
+**birthday-invite.html** - A creative project page displaying a birthday invitation. This page features party details, event date and time, information about what to bring, and location details with a Google Maps link. The page includes an image of a birthday cake and presents the invitation in an engaging, festive manner.
 
 ## Features and Capabilities
 
-Modern Responsive Design: The portfolio is fully responsive and adapts beautifully to all screen sizes. Whether viewed on a large desktop monitor, tablet, or mobile phone, the layout adjusts automatically to provide optimal viewing experience. The responsive design ensures that all content remains readable and accessible regardless of device.
+- **Modern Responsive Design**: The portfolio is fully responsive and adapts beautifully to all screen sizes. Whether viewed on a large desktop monitor, tablet, or mobile phone, the layout adjusts automatically to provide optimal viewing experience. The responsive design ensures that all content remains readable and accessible regardless of device.
 
-Semantic HTML5 Structure: All pages are built using proper semantic HTML5 markup, including appropriate heading hierarchy, proper use of semantic tags, and accessible meta information. This structure benefits both users and search engines.
+- **Semantic HTML5 Structure**: All pages are built using proper semantic HTML5 markup, including appropriate heading hierarchy, proper use of semantic tags, and accessible meta information. This structure benefits both users and search engines.
 
-Professional CSS3 Styling: The portfolio features clean, modern CSS3 styling with a carefully chosen color palette, professional typography, appropriate spacing and padding, smooth transitions, and interactive hover effects. The styling enhances the professional appearance without being overwhelming.
+- **Professional CSS3 Styling**: The portfolio features clean, modern CSS3 styling with a carefully chosen color palette, professional typography, appropriate spacing and padding, smooth transitions, and interactive hover effects. The styling enhances the professional appearance without being overwhelming.
 
-Consistent Navigation: All pages include easy-to-access navigation links and back-to-home buttons for simple site navigation. The navigation is intuitive and helps users move between different sections efficiently.
+- **Consistent Navigation**: All pages include easy-to-access navigation links and back-to-home buttons for simple site navigation. The navigation is intuitive and helps users move between different sections efficiently.
 
-Mobile Optimized: Specific optimizations for mobile devices ensure excellent performance and appearance on phones and tablets. Font sizes, images, and layout adjust appropriately for smaller screens.
+- **Mobile Optimized**: Specific optimizations for mobile devices ensure excellent performance and appearance on phones and tablets. Font sizes, images, and layout adjust appropriately for smaller screens.
 
-Cross-Browser Compatible: The portfolio works correctly in all modern web browsers, ensuring maximum accessibility for all users regardless of their browser choice.
+- **Cross-Browser Compatible**: The portfolio works correctly in all modern web browsers, ensuring maximum accessibility for all users regardless of their browser choice.
 
-Clean Code Organization: All HTML and CSS code is well-organized, properly indented, and includes comments where helpful. The code is easy to read, understand, and modify.
+- **Clean Code Organization**: All HTML and CSS code is well-organized, properly indented, and includes comments where helpful. The code is easy to read, understand, and modify.
 
-Fast Loading: All assets are optimized for quick loading. Images are appropriately sized, and the stylesheet is efficient and minimal.
+- **Fast Loading**: All assets are optimized for quick loading. Images are appropriately sized, and the stylesheet is efficient and minimal.
 
-SEO Friendly: The portfolio includes proper meta tags, descriptive content, and semantic HTML structure that helps with search engine optimization.
+- **SEO Friendly**: The portfolio includes proper meta tags, descriptive content, and semantic HTML structure that helps with search engine optimization.
 
 ## Detailed Page Descriptions
 
-Home Page (index.html)
+### Home Page (index.html)
 
 The index.html file is the main entry point and landing page of the portfolio. When visitors first access the site, they are greeted with a professional home page that immediately communicates the portfolio owner's professional identity and work.
 
-Content and Layout:
+#### Content and Layout
 
 The page features a large, clear heading with the portfolio owner's name, Paras Rana, immediately establishing identity. Below the name is a professional subtitle stating "I'm a Web Developer" to clearly communicate the professional role.
 
 Two main projects are featured with thumbnail preview images and descriptive links. Each project section includes:
 
-A project title that serves as a clickable link to the full project page
-A preview image showing what the project looks like
-Proper alt text for accessibility
+- A project title that serves as a clickable link to the full project page
+- A preview image showing what the project looks like
+- Proper alt text for accessibility
 
 The Movie Ranking Project section displays a preview image of the movie ranking project interface, allowing visitors to see what the project looks like before clicking to view more details.
 
@@ -120,24 +120,24 @@ The Birthday Invite Project section shows a preview of the birthday invitation d
 
 Below the featured projects, two additional navigation links provide quick access to supplementary information:
 
-An About Me link leading to the complete biographical information
-A Contact Me link allowing visitors to find contact details
+- An About Me link leading to the complete biographical information
+- A Contact Me link allowing visitors to find contact details
 
 The layout uses horizontal rule separators to clearly divide different sections and improve visual organization.
 
-Navigation and Interactivity:
+#### Navigation and Interactivity
 
 All links are properly styled with hover effects that change color when users move their mouse over them, providing visual feedback. This interactivity makes the page more engaging and helps users understand which elements are clickable.
 
-Mobile Responsiveness:
+#### Mobile Responsiveness
 
 On mobile devices, the layout stacks vertically, with images resizing appropriately and text remaining readable. The page maintains its professional appearance on all device sizes.
 
-Movie Ranking Project Page (movie-ranking.html)
+### Movie Ranking Project Page (movie-ranking.html)
 
 This dedicated project page located in the public folder provides detailed information about the movie ranking project. The page showcases a list of the portfolio creator's favorite movies with descriptions and personal commentary.
 
-Content Structure:
+#### Content Structure
 
 The page begins with a back-to-home navigation link for easy return to the main portfolio page. A prominent heading introduces the project name: "The Best Movies"
 
@@ -145,134 +145,113 @@ A subheading provides context: "My top 3 movies of all-time"
 
 Three movie entries are displayed with individual movie titles and detailed descriptions:
 
-Spirited Away - Described as a favorite anime with beautiful imagery
-Ex Machina - Noted as a really cool sci-fi movie
-Drive - Praised as a super beautiful, artistic film
+- Spirited Away - Described as a favorite anime with beautiful imagery
+- Ex Machina - Noted as a really cool sci-fi movie
+- Drive - Praised as a super beautiful, artistic film
 
 Each entry is formatted as a movie title followed by a paragraph describing the movie's appeal. This simple structure makes the content easy to scan and read.
 
-Design Elements:
+#### Design Elements
 
 The page uses horizontal rules to visually separate sections and organize content. A professional footer with copyright information appears at the bottom of the page.
 
-Responsive Layout:
+#### Responsive Layout
 
 The movie list adapts well to smaller screens, with text remaining readable and properly formatted for mobile viewing.
 
-Birthday Invite Project Page (birthday-invite.html)
+### Birthday Invite Project Page (birthday-invite.html)
 
 This creative project page showcases a birthday invitation, demonstrating the ability to create engaging, themed content. The page includes party details, logistics, and location information in an organized, visually appealing format.
 
-Key Content Elements:
+#### Key Content Elements
 
-A back-to-home link appears at the top for easy navigation back to the portfolio main page.
+- A back-to-home link appears at the top for easy navigation back to the portfolio main page.
+- A prominent "It's My Birthday" heading immediately communicates the page's purpose
+- The date is clearly displayed: "On the 12th May"
+- A festive birthday cake image from an external CDN source adds visual interest and reinforces the birthday theme
+- A "What to bring" section presents an organized list of suggested items for the birthday celebration
+- Practical details about what to bring are humorously described for enhanced engagement
+- A "This is where you need to go" section provides location information with a clickable Google Maps link
+- Professional footer with copyright information
 
-A prominent "It's My Birthday" heading immediately communicates the page's purpose
-
-The date is clearly displayed: "On the 12th May"
-
-A festive birthday cake image from an external CDN source adds visual interest and reinforces the birthday theme
-
-A "What to bring" section presents an organized list of suggested items for the birthday celebration
-
-Practical details about what to bring are humorously described for enhanced engagement
-
-A "This is where you need to go" section provides location information with a clickable Google Maps link
-
-The Google Maps link is a fully functional hyperlink that opens location details when clicked
-
-Professional footer with copyright information
-
-Party Details:
+#### Party Details
 
 The page clearly communicates that attendees should bring balloons, cake, and maintain an appetite for the abundant food. Each item includes a brief, engaging description.
 
-Location Information:
+#### Location Information
 
-The Google Maps link provides complex geographic coordinates that display the exact party location when clicked. This makes it easy for invitees to locate the event.
+The page provides location information with a clickable Google Maps link. This makes it easy for invitees to locate the event.
 
-Visual Appeal:
+#### Visual Appeal
 
 The birthday cake image from an external source adds festive visual elements to the invitation, making it more engaging and thematic.
 
-About Me Page (about.html)
+### About Me Page (about.html)
 
 The About Me page provides biographical information and professional background about the portfolio creator. This page helps visitors understand more about the person behind the portfolio and their professional background.
 
-Content Overview:
+#### Content Overview
 
-A back-to-home navigation link appears at the top of the page for easy return to the main portfolio
+- A back-to-home navigation link appears at the top of the page for easy return to the main portfolio
+- A prominent "About Me" heading introduces the biographical section
+- The page contains three full paragraphs of Lorem Ipsum placeholder text describing professional background, experience, and achievements. While currently using placeholder text, this section can be customized with real biographical information specific to Paras Rana.
+- The content covers professional experience, accomplishments, skills, and personal background in substantial detail, providing visitors with comprehensive understanding of the portfolio creator's background.
 
-A prominent "About Me" heading introduces the biographical section
+#### Professional Formatting
 
-The page contains three full paragraphs of Lorem Ipsum placeholder text describing professional background, experience, and achievements. While currently using placeholder text, this section can be customized with real biographical information specific to Paras Rana.
+- Paragraphs are properly formatted with consistent spacing and typography
+- Text is fully responsive and readable on all device sizes
+- A professional footer with copyright information appears at the bottom
 
-The content covers professional experience, accomplishments, skills, and personal background in substantial detail, providing visitors with comprehensive understanding of the portfolio creator's background.
-
-Professional Formatting:
-
-Paragraphs are properly formatted with consistent spacing and typography
-
-Text is fully responsive and readable on all device sizes
-
-A professional footer with copyright information appears at the bottom
-
-Purpose and Customization:
+#### Purpose and Customization
 
 This page serves as a template for sharing professional biography and background information. The placeholder text can be easily replaced with actual biographical content, achievement summaries, professional background descriptions, or any other relevant personal or professional information.
 
-Contact Page (contact.html)
+### Contact Page (contact.html)
 
 The Contact page provides essential contact information in a clear, organized format, making it easy for visitors to get in touch with the portfolio creator through various channels.
 
-Contact Information Provided:
+#### Contact Information Provided
 
-Phone Number: +123456789 - Clearly labeled and formatted for easy reference
+- **Phone Number**: +123456789 - Clearly labeled and formatted for easy reference
+- **Email Address**: me@gmail.com - Standard email contact information
+- **Physical Address**: A complete mailing address with multiple lines
+  - 123 North Street - Street address
+  - Some City - City name
+  - Some Country - Country designation
 
-Email Address: me@gmail.com - Standard email contact information
+#### Navigation and Layout
 
-Physical Address: A complete mailing address with multiple lines
-123 North Street - Street address
-Some City - City name
-Some Country - Country designation
+- A back-to-home link appears at the top for easy return to the main portfolio
+- The contact information is organized with clear headings for each contact method
+- A horizontal rule separator provides visual organization
+- A professional footer with copyright information
 
-Navigation and Layout:
+#### Organization and Presentation
 
-A back-to-home link appears at the top for easy return to the main portfolio
+Each contact method is presented with bold labels ("Tel:", "Email:", "Address:") followed by the actual contact details, making the page scannable and easy to read. The address is formatted across multiple lines with line breaks for clarity and professional presentation.
 
-The contact information is organized with clear headings for each contact method
-
-A horizontal rule separator provides visual organization
-
-A professional footer with copyright information
-
-Organization and Presentation:
-
-Each contact method is presented with bold labels ("Tel:", "Email:", "Address:") followed by the actual contact details, making the page scannable and easy to read.
-
-The address is formatted across multiple lines with line breaks for clarity and professional presentation.
-
-Responsive Design:
+#### Responsive Design
 
 The contact information adapts well to mobile devices, remaining readable and accessible on small screens.
 
-Customization:
+#### Customization
 
 All contact information is easily customizable. You can replace the placeholder phone number, email, and address with actual contact details.
 
 ## Getting Started and Installation
 
-No Installation Required:
+### No Installation Required
 
 The HTML Portfolio is a static website project and requires no installation process. All files are plain HTML and CSS text files that can be opened directly in any web browser or text editor.
 
-Requirements:
+### Requirements
 
-A web browser (Chrome, Firefox, Safari, Edge, or any modern browser)
-A text editor for customization (VS Code, Notepad++, Sublime Text, or any text editor)
-Optionally, a version control system like Git for managing your project
+- A web browser (Chrome, Firefox, Safari, Edge, or any modern browser)
+- A text editor for customization (VS Code, Notepad++, Sublime Text, or any text editor)
+- Optionally, a version control system like Git for managing your project
 
-Starting the Portfolio:
+### Starting the Portfolio
 
 1. Navigate to the HTML-PortFolio folder on your computer
 
@@ -284,26 +263,26 @@ Starting the Portfolio:
 
 5. Use the back-to-home links on each page to return to the main portfolio page
 
-Opening in a Browser:
+### Opening in a Browser
 
-First Method - Direct File Opening:
+**First Method - Direct File Opening:**
 - Locate the index.html file in the project directory
 - Double-click the file to open it in your default web browser
 - The portfolio will display immediately
 
-Second Method - Opening from Text Editor:
+**Second Method - Opening from Text Editor:**
 - Open your web browser independently
 - Drag and drop the index.html file into the browser window
 - Or use the browser's File menu to open the file
 
-Third Method - Local Development Server:
+**Third Method - Local Development Server:**
 For a more robust development environment, you can use a local development server:
 - If you have Python installed, navigate to the project directory and run: python -m http.server 8000
 - Then open your browser to http://localhost:8000
 
 ## How to Use the Portfolio
 
-Basic Navigation:
+### Basic Navigation
 
 1. Start by opening index.html in your web browser - this is the main portfolio home page
 
@@ -317,11 +296,11 @@ Basic Navigation:
 
 4. Project images on the home page are clickable and serve as links to the full project pages
 
-Exploring Project Pages:
+### Exploring Project Pages
 
 When you click on a project link, you are taken to a dedicated project page that provides additional details about that specific project. Take time to read the project descriptions and understand what each project demonstrates.
 
-Viewing Different Content:
+### Viewing Different Content
 
 The portfolio is organized into logical sections:
 
@@ -331,52 +310,52 @@ Birthday Invite - Creative invitation project
 About - Personal and professional background
 Contact - Ways to get in touch
 
-Responsive Viewing:
+### Responsive Viewing
 
 Try resizing your browser window to see how the portfolio adapts to different screen sizes. Notice how the layout changes at different breakpoints to remain readable and accessible on all devices.
 
-Testing Links:
+### Testing Links
 
 Click on all links to ensure they work properly and navigate to the correct pages. Pay attention to visual changes like link highlighting and hover effects.
 
-Printing Pages:
+### Printing Pages
 
 Most pages can be printed for offline viewing. Use your browser's Print function to create printed versions of portfolio pages if desired.
 
 ## Design and Styling Documentation
 
-CSS Organization and Structure:
+### CSS Organization and Structure
 
 The style.css file contains all styling rules for the entire portfolio. The stylesheet is organized into logical sections with comments to help find specific styling rules.
 
-Color Palette:
+#### Color Palette
 
 The portfolio uses a carefully selected color scheme for a professional appearance:
 
-Primary Color: #2c3e50 - Used for main headings and primary design elements
-Secondary Color: #34495e - Used for secondary headings and emphasis
-Link Color: #3498db - Used for all hyperlinks and interactive elements
-Hover Color: #2980b9 - Used when hovering over links for visual feedback
-Background Color: #f4f4f4 - Light gray background for body
-Text Color: #333 - Dark text for maximum readability
-Accent Color: #bdc3c7 - Used for borders and dividers
-Footer Color: #7f8c8d - Slightly muted color for footer text
+- **Primary Color**: #2c3e50 - Used for main headings and primary design elements
+- **Secondary Color**: #34495e - Used for secondary headings and emphasis
+- **Link Color**: #3498db - Used for all hyperlinks and interactive elements
+- **Hover Color**: #2980b9 - Used when hovering over links for visual feedback
+- **Background Color**: #f4f4f4 - Light gray background for body
+- **Text Color**: #333 - Dark text for maximum readability
+- **Accent Color**: #bdc3c7 - Used for borders and dividers
+- **Footer Color**: #7f8c8d - Slightly muted color for footer text
 
-Typography:
+### Typography
 
-Font Family: Segoe UI, Tahoma, Geneva, Verdana (system fonts for fast loading)
+**Font Family:** Segoe UI, Tahoma, Geneva, Verdana (system fonts for fast loading)
 
-Heading Styles:
+**Heading Styles:**
 - H1 (Main heading): 2.5rem font size, bold, dark color
 - H2 (Subheading): 1.8rem font size, medium dark color
 - H3 (Section heading): 1.3rem font size, secondary color
 
-Body Text:
+**Body Text:**
 - Font size: 1rem
 - Line height: 1.6 for good readability
 - Color: #555 for softer appearance than pure black
 
-Spacing and Layout:
+### Spacing and Layout
 
 The stylesheet defines consistent spacing throughout the portfolio:
 
@@ -385,7 +364,7 @@ The stylesheet defines consistent spacing throughout the portfolio:
 - Paragraph indentation: none (modern style)
 - List indentation: 30px for visual distinction
 
-Interactive Elements:
+### Interactive Elements
 
 Links have smooth color transitions when hovered over, providing visual feedback to users. Special styling for back-to-home links includes:
 
@@ -395,7 +374,7 @@ Links have smooth color transitions when hovered over, providing visual feedback
 - Rounded corners for modern appearance
 - Color change on hover
 
-Images:
+### Images
 
 All images are styled with:
 
@@ -405,7 +384,7 @@ All images are styled with:
 - Subtle box shadow for depth
 - Vertical margin for spacing
 
-Responsive Styling:
+### Responsive Styling
 
 The stylesheet includes media queries for mobile devices that adjust:
 
@@ -416,15 +395,15 @@ The stylesheet includes media queries for mobile devices that adjust:
 
 ## Responsive Design and Breakpoints
 
-Mobile First Approach:
+### Mobile First Approach
 
 The portfolio is designed with a mobile-first philosophy, ensuring the design works perfectly on small screens first, then progressively enhances for larger screens.
 
-Primary Breakpoint (768px):
+### Primary Breakpoint (768px)
 
 The main responsive breakpoint occurs at 768 pixels, which represents the typical boundary between mobile and tablet devices.
 
-Desktop Layout (769px and above):
+### Desktop Layout (769px and above)
 
 On larger screens like desktop computers and large tablets:
 
@@ -435,7 +414,7 @@ On larger screens like desktop computers and large tablets:
 - Generous padding and margins for spacious feel
 - Multiple columns in complex layouts
 
-Mobile Layout (768px and below):
+### Mobile Layout (768px and below)
 
 On smaller screens like phones and small tablets:
 
@@ -448,7 +427,7 @@ On smaller screens like phones and small tablets:
 - Minimal padding (10px) for screen space efficiency
 - Single column layout throughout
 
-Testing Responsive Design:
+### Testing Responsive Design
 
 To test responsive design yourself:
 
@@ -459,7 +438,7 @@ To test responsive design yourself:
 5. Resize the browser window to see breakpoints in action
 6. Notice how elements reflow and adjust for different screen sizes
 
-Common Viewport Sizes:
+### Common Viewport Sizes
 
 Mobile Phones:
 - iPhone SE: 375px wide
@@ -467,21 +446,21 @@ Mobile Phones:
 - Samsung Galaxy: 412px wide
 - Generic Mobile: 768px maximum for mobile
 
-Tablets:
+**Tablets:**
 - iPad Mini: 768px wide
 - iPad: 810px wide
 
-Desktop:
+**Desktop:**
 - Laptop: 1366px wide
 - Desktop Monitor: 1920px wide and above
 
 ## Technologies and Dependencies
 
-HTML5:
+### HTML5
 
 The portfolio uses modern HTML5 semantic markup including proper document structure, meta tags for character encoding and viewport settings, and semantic elements like header, section, footer, and nav tags where appropriate.
 
-CSS3:
+### CSS3
 
 The portfolio uses CSS3 features including:
 - Flexible box layout for responsive design
@@ -491,7 +470,7 @@ The portfolio uses CSS3 features including:
 - Border radius for rounded corners
 - Box shadows for depth effects
 
-No External Dependencies:
+### No External Dependencies
 
 The portfolio has no external JavaScript dependencies or required libraries. It is pure HTML and CSS, which means:
 
@@ -512,139 +491,155 @@ The portfolio works in all modern browsers:
 - Edge (all versions)
 - Opera (all recent versions)
 
-Older Browser Considerations:
+### Older Browser Considerations
 
 While the portfolio will display in older browsers like Internet Explorer, some styling may not render exactly as intended. For maximum compatibility and visual quality, users should use a modern browser.
 
 ## File Descriptions and Purposes
 
-index.html (Main Portfolio Page)
+### index.html (Main Portfolio Page)
 
-Size: Approximately 25 lines of code
-Purpose: Landing page introducing the portfolio and featuring main projects
-Key Content: Portfolio title, professional subtitle, project thumbnails with images, navigation to other sections
+**Size:** Approximately 25 lines of code
+**Purpose:** Landing page introducing the portfolio and featuring main projects
+**Key Content:** Portfolio title, professional subtitle, project thumbnails with images, navigation to other sections
 
-What This File Does:
+#### What This File Does
+
 - Displays the portfolio owner's name and profession
 - Shows preview images for featured projects
 - Provides links to project detail pages
 - Links to about and contact information
 - Sets the tone for the entire portfolio with professional design
 
-When You Use It:
+#### When You Use It
+
 - Every visitor to your portfolio starts here
 - This is the page you share when promoting your portfolio
 - This is the page search engines use to index your portfolio
 
-Customization Tips:
+#### Customization Tips
+
 - Replace "Paras Rana" with your name
 - Replace "I'm a Web Developer" with your professional title
 - Replace project titles with your actual projects
 - Update image paths to your project screenshots
 
-about.html (Biography Page)
+### about.html (Biography Page)
 
-Size: Full HTML page with Lorem Ipsum content
-Purpose: Personal and professional background information
-Key Content: Biography, professional background, experience summary
+**Size:** Full HTML page with Lorem Ipsum content
+**Purpose:** Personal and professional background information
+**Key Content:** Biography, professional background, experience summary
 
-What This File Does:
+#### What This File Does
+
 - Provides detailed information about the portfolio creator
 - Helps visitors get to know the professional behind the work
 - Builds credibility and personal connection with visitors
 - Demonstrates ability to create content pages
 
-When You Use It:
+#### When You Use It
+
 - Visitors interested in learning more about you click this link
 - Recruiters and potential clients visit this page to evaluate professional background
 - Helps establish professional identity and expertise
 
-Customization Tips:
+#### Customization Tips
+
 - Replace Lorem Ipsum placeholder text with real biography
 - Describe your actual professional background
 - Highlight key achievements and accomplishments
 - Include educational background if relevant
 - Mention relevant skills and expertise areas
 
-contact.html (Contact Information Page)
+### contact.html (Contact Information Page)
 
-Size: Compact HTML page with structured contact info
-Purpose: Provide contact information in accessible format
-Key Content: Phone number, email address, physical address
+**Size:** Compact HTML page with structured contact info
+**Purpose:** Provide contact information in accessible format
+**Key Content:** Phone number, email address, physical address
 
-What This File Does:
+#### What This File Does
+
 - Displays various ways to contact the portfolio owner
 - Makes contact information easy to find
 - Provides multiple contact methods for visitor convenience
 - Formats contact details clearly and professionally
 
-When You Use It:
+#### When You Use It
+
 - Visitors wanting to get in touch click this link
 - Potential clients or employers find how to contact you
 - Makes it easy for interested parties to reach out
 
-Customization Tips:
+#### Customization Tips
+
 - Replace +123456789 with your actual phone number
 - Replace me@gmail.com with your actual email address
 - Update address with your actual location information
 - Add social media links if desired
 - Consider adding contact form in future versions
 
-movie-ranking.html (Project Detail Page)
+### movie-ranking.html (Project Detail Page)
 
-Size: Dedicated project page with three movie entries
-Purpose: Showcase a specific project with detailed information
-Key Content: Movie list with descriptions and personal ratings
+**Size:** Dedicated project page with three movie entries
+**Purpose:** Showcase a specific project with detailed information
+**Key Content:** Movie list with descriptions and personal ratings
 
-What This File Does:
+#### What This File Does
+
 - Displays a sample project demonstrating web development skills
 - Shows ability to create organized lists and detailed content
 - Provides an example of a project detail page
 - Demonstrates professional presentation of information
 
-When You Use It:
+#### When You Use It
+
 - Visitors click "Movie Ranking Project" link to view this page
 - Demonstrates ability to create content pages specific to projects
 - Serves as example structure for other project pages you might create
 
-Customization Tips:
+#### Customization Tips
+
 - Replace movie titles with your actual project titles
 - Update descriptions with information about your real projects
 - Add more movies or projects as needed
 - Include images or additional details
 - Link to live projects if available
 
-birthday-invite.html (Creative Project Page)
+### birthday-invite.html (Creative Project Page)
 
-Size: Dedicated project page with invitation design
-Purpose: Showcase a creative project with festive content
-Key Content: Birthday invitation with date, activities, and location
+**Size:** Dedicated project page with invitation design
+**Purpose:** Showcase a creative project with festive content
+**Key Content:** Birthday invitation with date, activities, and location
 
-What This File Does:
+#### What This File Does
+
 - Displays a creative, themed project example
 - Shows ability to design special event pages
 - Includes linked external resources (images and maps)
 - Demonstrates responsive design for complex layouts
 
-When You Use It:
+#### When You Use It
+
 - Visitors click "Birthday Invite Project" link to view this page
 - Demonstrates creative thinking in web design
 - Serves as example for designing special event pages
 
-Customization Tips:
+#### Customization Tips
+
 - Update date and event details with real information
 - Replace URL in image source with your own image
 - Update address and location information
 - Add more event details or activities as needed
 - Customize color scheme to match event theme
 
-style.css (Master Stylesheet)
+### style.css (Master Stylesheet)
 
-Size: Comprehensive CSS file with 150+ lines
-Purpose: Control all visual styling and layout for entire portfolio
-Key Content: Color definitions, typography, spacing, responsive rules
+**Size:** Comprehensive CSS file with 150+ lines
+**Purpose:** Control all visual styling and layout for entire portfolio
+**Key Content:** Color definitions, typography, spacing, responsive rules
 
-What This File Does:
+#### What This File Does
+
 - Defines colors used throughout the portfolio
 - Sets typography and font sizes
 - Controls spacing, padding, and margins
@@ -652,140 +647,144 @@ What This File Does:
 - Manages interactive states (hover, focus)
 - Creates consistent visual appearance across all pages
 
-When You Use It:
+#### When You Use It
+
 - Controls appearance of every HTML page
 - Used by all HTML files through link tag
 - Applied automatically to all elements on all pages
 
-Customization Tips:
+#### Customization Tips
+
 - Change colors to match your branding
 - Adjust font sizes for different style preference
 - Modify spacing for different layout feel
 - Add new rules for custom elements
 - Test changes on multiple screen sizes
 
-README.md (Documentation)
+### README.md (Documentation)
 
-Purpose: Provide comprehensive information about the entire project
-Key Content: Setup instructions, feature descriptions, technical information
+**Purpose:** Provide comprehensive information about the entire project
+**Key Content:** Setup instructions, feature descriptions, technical information
 
-What This File Does:
+#### What This File Does
+
 - Explains what the portfolio is and what it contains
 - Provides instructions for setup and usage
 - Documents all features and capabilities
 - Lists technologies and requirements
 - Guides customization and deployment
 
-When You Use It:
+#### When You Use It
+
 - Anyone interested in understanding the project reads this file
 - Serves as main documentation for the project
 - Helps new users get started quickly
 
 ## Troubleshooting and Common Issues
 
-Images Not Displaying:
+### Images Not Displaying
 
-Problem: Project images appear as broken image icons instead of showing pictures
+**Problem:** Project images appear as broken image icons instead of showing pictures
 
-Solution 1: Verify image file paths in HTML
+#### Solution 1: Verify image file paths in HTML
 - Check that image files exist in the assets/images/ directory
 - Ensure filenames match exactly in the src attributes
 - Remember that file names are case-sensitive on some systems
 
-Solution 2: Check file extensions
+#### Solution 2: Check file extensions
 - Verify files are actual image files (PNG, JPG, GIF)
 - Use correct file extensions in src attributes
 - Use absolute paths starting with ./ for relative references
 
-Solution 3: Verify image file integrity
+#### Solution 3: Verify image file integrity
 - Open image files directly to ensure they display correctly
 - Re-save images if they appear corrupted
 - Use web-safe image formats (PNG, JPG, WebP)
 
-Links Not Working:
+### Links Not Working
 
-Problem: Clicking links doesn't navigate to expected pages
+**Problem:** Clicking links doesn't navigate to expected pages
 
-Solution 1: Verify link paths
+#### Solution 1: Verify link paths
 - Check that href attributes point to correct files
 - Use ./ for files in the same directory
 - Use ../ to go up one directory level to public folder
 - Ensure correct filenames and extensions in links
 
-Solution 2: Check file organization
+#### Solution 2: Check file organization
 - Verify all HTML files are in correct directories
 - Ensure index.html is in the root directory
 - Ensure public/ files are in public folder
 - Do not rename files without updating all links
 
-Solution 3: Open index.html from correct location
+#### Solution 3: Open index.html from correct location
 - Always start by opening index.html from the project root
 - Do not open html files directly from file manager in some cases
 - Use a local server if available for more reliable behavior
 
-CSS Not Applying:
+### CSS Not Applying
 
-Problem: Pages display without any styling
+**Problem:** Pages display without any styling
 
-Solution 1: Verify stylesheet link
+#### Solution 1: Verify stylesheet link
 - Check that style.css file exists in assets/ folder
 - Verify href in link tag matches file path
 - Ensure href uses correct relative path (./assets/style.css)
 - Check for typos in filename
 
-Solution 2: Check browser cache
+#### Solution 2: Check browser cache
 - Clear browser cache and reload page
 - Use Ctrl+Shift+R (hard refresh) to reload
 - Try opening in a different browser
 - Check that CSS file is not blocked
 
-Solution 3: Inspect CSS with Developer Tools
+#### Solution 3: Inspect CSS with Developer Tools
 - Open Browser Developer Tools (F12)
 - Check if CSS file loads successfully
 - Look for any error messages in console
 - Verify CSS rules are being applied
 
-Page Layout Broken:
+### Page Layout Broken
 
-Problem: Content appears misaligned or overlapping on some devices
+**Problem:** Content appears misaligned or overlapping on some devices
 
-Solution 1: Clear browser zoom
+#### Solution 1: Clear browser zoom
 - Press Ctrl+0 to reset zoom to 100%
 - Try viewing in different browser window size
 - Check that viewport meta tag is present in HTML head
 
-Solution 2: Test responsive design
+#### Solution 2: Test responsive design
 - Open Developer Tools responsive mode
 - Test on different device sizes
 - Verify media queries are working correctly
 - Check CSS is loading properly
 
-Solution 3: Check screen resolution
+#### Solution 3: Check screen resolution
 - Try on different monitors or devices
 - Zoom out browser window to see full layout
 - Verify minimum width requirements are met
 - Check that floating elements are properly cleared
 
-Special Characters Display Incorrectly:
+### Special Characters Display Incorrectly
 
-Problem: Letters with accents or special characters appear as strange symbols
+**Problem:** Letters with accents or special characters appear as strange symbols
 
-Solution: Verify character encoding
+#### Solution: Verify character encoding
 - Ensure meta charset="UTF-8" tag is in HTML head
 - Save files with UTF-8 encoding in text editor
 - Verify special characters are typed correctly
 - Check that encoding matches throughout project
 
-Mobile Version Not Responsive:
+### Mobile Version Not Responsive
 
-Problem: Mobile view does not adapt to small screen
+**Problem:** Mobile view does not adapt to small screen
 
-Solution 1: Verify viewport meta tag
+#### Solution 1: Verify viewport meta tag
 - Check that <meta name="viewport"> tag exists in HTML head
 - Verify it includes content="width=device-width, initial-scale=1.0"
 - Refresh browser after confirming
 
-Solution 2: Check media queries in CSS
+#### Solution 2: Check media queries in CSS
 - Verify media queries are present for mobile sizes
 - Check breakpoint value (768px)
 - Test changes in responsive design mode
@@ -793,7 +792,7 @@ Solution 2: Check media queries in CSS
 
 ## Customization Guide
 
-Changing Colors:
+### Changing Colors
 
 The entire color scheme can be customized by modifying the color values in style.css:
 
@@ -816,7 +815,7 @@ To change background color:
 4. Change to your preferred background color
 5. Save and refresh to see changes
 
-Modifying Text and Content:
+### Modifying Text and Content
 
 Changing portfolio title:
 1. Open index.html in text editor
@@ -843,7 +842,7 @@ Updating contact information:
 4. Change address to your location
 5. Save and test that information displays correctly
 
-Changing Fonts:
+### Changing Fonts
 
 The portfolio uses system fonts for fast loading. To change fonts:
 
@@ -858,9 +857,9 @@ Modern font choices:
 - Georgia, serif (elegant, traditional)
 - Courier New, monospace (technical, code-like)
 
-Adding New Pages:
+### Adding New Pages
 
-To add a new project page:
+#### To add a new project page:
 
 1. Create new HTML file in public/ folder with descriptive name
 2. Copy HTML structure from existing project page
@@ -870,23 +869,23 @@ To add a new project page:
 6. Add footer with copyright
 7. Link from index.html or other pages
 
-To add new images:
+#### To add new images:
 
 1. Save image files to assets/images/ folder
 2. Use descriptive filenames (my-project.png)
 3. Reference images with correct paths in src attributes
 4. Include helpful alt text for accessibility
 
-Adjusting Spacing and Sizing:
+### Adjusting Spacing and Sizing
 
-To increase padding or margins:
+#### To increase padding or margins:
 
 1. Open style.css
 2. Find property like margin-bottom or padding
 3. Adjust values (20px, 30px, etc.)
 4. Save and refresh to see changes
 
-To change heading sizes:
+#### To change heading sizes:
 
 1. Find h1, h2, or h3 styles
 2. Modify font-size values
@@ -895,9 +894,9 @@ To change heading sizes:
 
 ## Recent Updates and Changes
 
-Version 1.0 - Initial Release
+### Version 1.0 - Initial Release
 
-Complete HTML5 Structure: Added proper HTML5 doctype and semantic structure to all pages. Ensured all files include proper head sections with meta tags for charset and viewport settings. This creates a solid foundation for web standards compliance.
+**Complete HTML5 Structure:** Added proper HTML5 doctype and semantic structure to all pages. Ensured all files include proper head sections with meta tags for charset and viewport settings. This creates a solid foundation for web standards compliance.
 
 Unified CSS Stylesheet: Created comprehensive style.css file with consistent styling across all pages. Defined color palette, typography rules, spacing guidelines, and responsive design breakpoints. The unified stylesheet ensures consistent appearance throughout the portfolio.
 
@@ -917,9 +916,9 @@ Documentation: Created comprehensive README.md file with complete project docume
 
 ## Deployment Instructions
 
-Deploying to a Web Server:
+### Deploying to a Web Server
 
-GitHub Pages (Free Hosting):
+#### GitHub Pages (Free Hosting)
 
 1. Create GitHub account if you don't have one (github.com)
 2. Create new repository named "username.github.io"
@@ -928,7 +927,7 @@ GitHub Pages (Free Hosting):
 5. Commit and push to GitHub
 6. Your portfolio will be live at https://username.github.io
 
-Netlify (Free Hosting with Easy Deploy):
+#### Netlify (Free Hosting with Easy Deploy)
 
 1. Create Netlify account (netlify.com)
 2. Connect your GitHub repository or upload files directly
@@ -936,14 +935,14 @@ Netlify (Free Hosting with Easy Deploy):
 4. Get free HTTPS and custom domain option
 5. Portfolio accessible at your custom Netlify URL
 
-Traditional Web Hosting:
+#### Traditional Web Hosting
 
 1. Purchase web hosting plan from provider (Bluehost, GoDaddy, etc.)
 2. Upload HTML files to web server using FTP or control panel
 3. Ensure index.html is in root directory
 4. Your portfolio accessible at your domain name
 
-Deploying Locally:
+#### Deploying Locally
 
 For local testing before deploying online:
 
@@ -952,14 +951,14 @@ For local testing before deploying online:
 3. All links and images should work correctly
 4. Test all pages and responsive design on different screen sizes
 
-Domain Name Setup:
+#### Domain Name Setup
 
 1. Register domain through registrar (GoDaddy, Namecheap, etc.)
 2. Configure DNS settings to point to your hosting
 3. Wait for DNS propagation (up to 24 hours)
 4. Access portfolio through your custom domain
 
-Custom Domain with GitHub Pages:
+#### Custom Domain with GitHub Pages
 
 1. Register custom domain through registrar
 2. Add CNAME file to your GitHub repository containing domain name
@@ -969,7 +968,7 @@ Custom Domain with GitHub Pages:
 
 ## Best Practices and Standards
 
-Code Quality:
+### Code Quality
 
 - Write valid HTML5 and CSS3 code
 - Use proper indentation (2 spaces) for readability
@@ -977,7 +976,7 @@ Code Quality:
 - Keep code organized and logical
 - Follow naming conventions for files and folders
 
-Accessibility:
+### Accessibility
 
 - Always include meaningful alt text for images
 - Use semantic HTML tags appropriately
@@ -985,7 +984,7 @@ Accessibility:
 - Make links distinguishable from regular text
 - Test with keyboard navigation only (no mouse)
 
-Performance:
+### Performance
 
 - Optimize image file sizes for faster loading
 - Minimize CSS and JavaScript where possible
@@ -993,7 +992,7 @@ Performance:
 - Test page load speed in different conditions
 - Cache resources where appropriate
 
-Maintainability:
+### Maintainability
 
 - Organize files logically in folders
 - Use descriptive filenames for easy identification
@@ -1001,7 +1000,7 @@ Maintainability:
 - Document changes and updates
 - Consider future expansion and scalability
 
-Security:
+### Security
 
 - Validate all user input if adding forms
 - Use HTTPS for deployed sites
@@ -1011,7 +1010,7 @@ Security:
 
 ## Browser Compatibility
 
-Fully Supported Browsers:
+### Fully Supported Browsers
 
 Chrome/Chromium: All recent versions display perfectly
 Firefox: All recent versions display perfectly
@@ -1019,13 +1018,13 @@ Safari: All recent versions display perfectly
 Edge: All recent versions display perfectly
 Opera: All recent versions display perfectly
 
-Partially Supported Browsers:
+### Partially Supported Browsers
 
 Internet Explorer: Basic display but some styling may not work perfectly
 Older Firefox versions: May display but with reduced styling
 Older Safari versions: May display but with reduced styling
 
-Recommended Browsers:
+### Recommended Browsers
 
 For best experience and latest features, use:
 - Chrome (version 90+)
@@ -1033,14 +1032,14 @@ For best experience and latest features, use:
 - Safari (version 14+)
 - Edge (version 90+)
 
-Mobile Browser Compatibility:
+### Mobile Browser Compatibility
 
 Chrome Mobile: Full compatibility
 Safari Mobile (iOS): Full compatibility
 Firefox Mobile: Full compatibility
 Samsung Browser: Full compatibility
 
-Testing Compatibility:
+### Testing Compatibility
 
 To test in different browsers:
 
